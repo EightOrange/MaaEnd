@@ -196,10 +196,13 @@
     },
     "OutpostTradingCloseTradeResult": {
         "desc": "交易后确认",
+        // 标题在结算动画中就会出现，等底部确认按钮出现后再点击。
         "recognition": "And",
         "all_of": [
-            "OutpostTradingCheckTradeResultHeader"
+            "OutpostTradingCheckTradeResultHeader",
+            "CloseRewardsButton"
         ],
+        "box_index": 1,
         "pre_delay": 0,
         "action": "Custom",
         "custom_action": "RepeatUntilNotFoundAction",
@@ -209,12 +212,6 @@
             "repeat_count": 10,
             "interval_ms": 200
         },
-        "target": [
-            35,
-            611,
-            58,
-            57
-        ],
         "post_delay": 0,
         "rate_limit": 0,
         "next": [
@@ -274,8 +271,10 @@
         "desc": "交易后确认，继续应用当前物品的保留规则",
         "recognition": "And",
         "all_of": [
-            "OutpostTradingCheckTradeResultHeader"
+            "OutpostTradingCheckTradeResultHeader",
+            "CloseRewardsButton"
         ],
+        "box_index": 1,
         "pre_delay": 0,
         "action": "Custom",
         "custom_action": "RepeatUntilNotFoundAction",
@@ -285,12 +284,6 @@
             "repeat_count": 10,
             "interval_ms": 200
         },
-        "target": [
-            35,
-            611,
-            58,
-            57
-        ],
         "post_delay": 0,
         "rate_limit": 0,
         "next": [
